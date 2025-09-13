@@ -16,7 +16,7 @@ const routes = [
   {
     path: "/marketing",
     name: "Marketing",
-    component: () => import("../pages/Marketing.vue"),
+    component: () => import("../pages/marketing.vue"),
     meta: { title: "Marketingz — Viva", transition: "slide-up" },
   },
   {
