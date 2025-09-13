@@ -10,7 +10,7 @@ const routes = [
   {
     path: "/studio",
     name: "Studio",
-    component: () => import("../pages/Studio.vue"),
+    component: () => import("../pages/studio.vue"),
     meta: { title: "Studioz — Viva", transition: "slide-down" },
   },
   {
